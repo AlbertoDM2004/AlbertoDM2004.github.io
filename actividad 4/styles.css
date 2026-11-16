@@ -3,9 +3,14 @@ h1{
 }
 
 table{
-    border: 1px solid;
+    border-collapse: separate;
+    border: 4px double red;
     text-align: center;
     margin: 0 auto;
+    border-spacing: 15px;
+    border-width: 6px;
+    font-weight: bold;
+
 }
 
 nav{
