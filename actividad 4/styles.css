@@ -1,7 +1,9 @@
+/*Aqui centramos el texto de la tarjeta h1 al centro de la página*/
 h1{
     text-align: center;
 }
 
+/*Aqui usaremos esta serie de comandos para poner un doble borde rojo con un grosor de 4px*/
 table{
     border-collapse: separate;
     border: 4px double red;
