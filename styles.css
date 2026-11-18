@@ -2,13 +2,30 @@
     background-color: rgb(136, 136, 255);
     text-align: center;
     padding: 15px;
+    width: 100%;
 }
 
 h2{
     text-align: center;
+    padding-bottom: 30px;
+}
 
+.enlaces{
+    text-align: center;
+    background-color: blue;
+    padding: 10px;
 }
 
 .enlace1{
-    
+    margin-right: 40px;
+    color: white;
+}
+
+.enlace2{
+    margin-right: 40px;
+    color: white;
+}
+
+.enlace3{
+    color: white;
 }
