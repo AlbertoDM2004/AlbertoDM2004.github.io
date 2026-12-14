@@ -1,31 +1,143 @@
-.Cabecera{
-    background-color: rgb(136, 136, 255);
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f6f3ee;
+    color: #262320;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.Cabecera {
+    background: linear-gradient(135deg, #7c2d12 0%, #451a03 100%);
+    color: #fffbeb;
+    padding: 2.2rem 1.5rem;
     text-align: center;
-    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+#nombre_alumno {
+    font-size: 2rem;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.enlaces {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background-color: #ffffff;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e5dfd5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.enlaces a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.65rem 1.35rem;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.enlaces a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.enlace1 {
+    background-color: #fef3c7;
+    color: #78350f;
+    border-color: #fcd34d;
+}
+
+.enlace1:hover {
+    background-color: #fde68a;
+}
+
+.enlace2 {
+    background-color: #e0f2fe;
+    color: #0c4a6e;
+    border-color: #7dd3fc;
+}
+
+.enlace2:hover {
+    background-color: #bae6fd;
+}
+
+.enlace3 {
+    background-color: #dcfce7;
+    color: #14532d;
+    border-color: #86efac;
+}
+
+.enlace3:hover {
+    background-color: #bbf7d0;
+}
+
+main {
+    flex: 1;
     width: 100%;
+    max-width: 900px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
 }
 
-h2{
+main section {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e7e1d8;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+main section h2 {
+    font-size: 1.5rem;
+    color: #7c2d12;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid #f59e0b;
+    display: inline-block;
+}
+
+.pie_pag {
+    background-color: #1f1c19;
+    color: #d6cfc4;
     text-align: center;
-    padding-bottom: 30px;
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+    margin-top: auto;
 }
 
-.enlaces{
-    text-align: center;
-    background-color: blue;
-    padding: 10px;
-}
+@media (max-width: 600px) {
+    #nombre_alumno {
+        font-size: 1.45rem;
+        letter-spacing: 0.08em;
+    }
 
-.enlace1{
-    margin-right: 40px;
-    color: white;
-}
+    .enlaces {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
-.enlace2{
-    margin-right: 40px;
-    color: white;
-}
+    .enlaces a {
+        text-align: center;
+    }
 
-.enlace3{
-    color: white;
+    main {
+        margin: 1.5rem auto;
+    }
+
+    main section {
+        padding: 1.4rem;
+    }
 }
