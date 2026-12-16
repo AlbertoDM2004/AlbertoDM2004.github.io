@@ -1,0 +1,203 @@
+/* Reset y estilos base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f6f3ee;
+    color: #262320;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabecera (Degradado marrón/cálido) */
+header {
+    background: linear-gradient(135deg, #7c2d12 0%, #451a03 100%);
+    color: #fffbeb;
+    padding: 2.2rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Barra de navegación (Volver a la página principal / Volver a la carta) */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.65rem 1.35rem;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    border: 1px solid transparent;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Primer botón: Volver a la página principal (Estilo Ámbar) */
+nav a:nth-child(1) {
+    background-color: #fef3c7;
+    color: #78350f;
+    border-color: #fcd34d;
+}
+
+nav a:nth-child(1):hover {
+    background-color: #fde68a;
+}
+
+/* Segundo botón: Volver a la carta (Estilo Azul) */
+nav a:nth-child(2) {
+    background-color: #e0f2fe;
+    color: #0c4a6e;
+    border-color: #7dd3fc;
+}
+
+nav a:nth-child(2):hover {
+    background-color: #bae6fd;
+}
+
+/* Contenedor principal */
+main {
+    width: 100%;
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Tarjeta blanca para el formulario */
+main section {
+    background-color: #ffffff;
+    padding: 2.2rem;
+    border-radius: 12px;
+    border: 1px solid #e7e1d8;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+/* Título h2 con subrayado ámbar */
+main section h2 {
+    font-size: 1.5rem;
+    color: #7c2d12;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #f59e0b;
+    display: inline-block;
+}
+
+/* Estructura interna del formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Ocultar saltos de línea innecesarios si los hubiera en el HTML */
+form br {
+    display: none;
+}
+
+/* Etiquetas (Elija un plato, Su nombre, Su reseña) */
+label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #451a03;
+    display: block;
+    text-align: left;
+    margin-top: 0.85rem;
+    margin-bottom: 0.35rem;
+}
+
+label:first-of-type {
+    margin-top: 0;
+}
+
+/* Desplegable (<select>), campos de texto y área de reseña */
+select,
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #262320;
+    background-color: #faf8f5;
+    border: 1px solid #d6cfc4;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* Cursor tipo mano en el desplegable */
+select {
+    cursor: pointer;
+}
+
+/* Efecto al hacer clic o seleccionar un campo */
+select:focus,
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+}
+
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* Botón PUBLICAR RESEÑA */
+button[type="submit"],
+input[type="submit"] {
+    background: linear-gradient(135deg, #7c2d12 0%, #5c1f0b 100%);
+    color: #fffbeb;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.9rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 1.25rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #9a3412 0%, #7c2d12 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(124, 45, 18, 0.25);
+}
+
+/* Pie de página */
+footer {
+    background-color: #1f1c19;
+    color: #d6cfc4;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+

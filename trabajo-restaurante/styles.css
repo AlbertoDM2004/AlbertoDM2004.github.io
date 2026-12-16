@@ -1,0 +1,196 @@
+/* Reset y estilos base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f6f3ee;
+    color: #262320;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabecera (Mismo degradado marrón/cálido) */
+header {
+    background: linear-gradient(135deg, #7c2d12 0%, #451a03 100%);
+    color: #fffbeb;
+    padding: 2.2rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Botón "Volver a la página principal" */
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.65rem 1.5rem;
+    border-radius: 8px;
+    background-color: #fef3c7;
+    color: #78350f;
+    border: 1px solid #fcd34d;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #fde68a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor principal */
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem; /* Separación entre tarjetas */
+}
+
+/* Tarjetas blancas para cada sección */
+main section {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e7e1d8;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+/* Títulos de sección con subrayado ámbar */
+main section h2 {
+    font-size: 1.5rem;
+    color: #7c2d12;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid #f59e0b;
+    display: inline-block;
+}
+
+/* Imagen de la fachada y pie de foto */
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+figure img,
+main section img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #e7e1d8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: block;
+}
+
+figcaption,
+figure p {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #6b635b;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Lista ordenada (Nuestros 3 platos principales) */
+ol {
+    list-style: none;
+    counter-reset: platos-counter;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+ol li {
+    counter-increment: platos-counter;
+    background-color: #faf8f5;
+    border: 1px solid #e7e1d8;
+    padding: 0.85rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #262320;
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+ol li::before {
+    content: counter(platos-counter);
+    background-color: #7c2d12;
+    color: #fffbeb;
+    font-size: 0.85rem;
+    font-weight: 700;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Enlaces internos (Horario y Formularios) */
+main section a {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 8px;
+    margin: 0.35rem 0.5rem 0.35rem 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    
+    /* Estilo verde suave (como enlace3) para los formularios */
+    background-color: #dcfce7;
+    color: #14532d;
+    border: 1px solid #86efac;
+}
+
+main section a:hover {
+    background-color: #bbf7d0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Si el enlace del Horario es el único en su sección o va primero, darle tono azul (como enlace2) */
+main section:nth-of-type(3) a {
+    background-color: #e0f2fe;
+    color: #0c4a6e;
+    border-color: #7dd3fc;
+}
+
+main section:nth-of-type(3) a:hover {
+    background-color: #bae6fd;
+}
+
+/* Pie de página */
+footer {
+    background-color: #1f1c19;
+    color: #d6cfc4;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+
